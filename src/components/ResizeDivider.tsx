@@ -43,7 +43,7 @@ export default function ResizeDivider() {
     [leftWidth, setLeftWidth],
   )
   return (
-    <div className='hover:bg-primary relative w-[1px] bg-gray-200 transition-all'>
+    <div className='hover:bg-primary relative w-[1px] bg-gray-200 transition-all dark:bg-neutral-800'>
       <i
         ref={handleRef}
         onMouseDown={handleMouseDown}

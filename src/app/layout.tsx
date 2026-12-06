@@ -34,10 +34,10 @@ export default function AppLayout() {
 
   return (
     <>
-      <section className='flex h-screen flex-1'>
+      <section className='flex h-screen flex-1 bg-white text-neutral-900 dark:bg-[#141414] dark:text-white/85'>
         <AsideMenus />
 
-        <main className='flex-1'>
+        <main className='min-w-0 flex-1'>
           <Suspense fallback={null}>
             <Outlet />
           </Suspense>

@@ -159,11 +159,11 @@ export default function VideoItem(props: { data: AppScope.VideoItem; showUpName?
         <div className='line-clamp-2 h-12 overflow-clip text-sm leading-6'>{videoInfo.title}</div>
 
         <div className='flex items-center justify-between space-x-2'>
-          <label className='flex flex-1 items-center truncate text-xs text-gray-400'>
+          <label className='flex flex-1 items-center truncate text-xs text-gray-400 dark:text-gray-500'>
             {props.showUpName !== false && (
               <>
                 <span
-                  className='hover:!text-primary inline-block cursor-pointer truncate !text-gray-400 transition-colors'
+                  className='hover:!text-primary inline-block cursor-pointer truncate !text-gray-400 transition-colors dark:!text-gray-500'
                   onClick={onClickUpName}
                 >
                   {videoInfo.owner.name}

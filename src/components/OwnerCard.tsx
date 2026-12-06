@@ -129,7 +129,7 @@ export default function OwnerCard() {
 
   return (
     <>
-      <section className='flex items-center rounded-lg bg-slate-50 p-4'>
+      <section className='flex items-center rounded-lg bg-slate-50 p-4 dark:bg-neutral-900'>
         <ImageView src={ownerInfo?.avatar} className='h-20 w-20 shrink-0 rounded-full' />
 
         <div className='mx-4 flex-1'>
@@ -142,8 +142,8 @@ export default function OwnerCard() {
               <LinkOutlined />
             </span>
           </p>
-          <p className='mt-2 text-sm text-gray-500'>MID:{query.mid}</p>
-          <p className='text-sm text-gray-500'>{ownerInfo?.sign}</p>
+          <p className='mt-2 text-sm text-gray-500 dark:text-gray-400'>MID:{query.mid}</p>
+          <p className='text-sm text-gray-500 dark:text-gray-400'>{ownerInfo?.sign}</p>
         </div>
 
         <Dropdown

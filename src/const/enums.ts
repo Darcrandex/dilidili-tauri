@@ -12,6 +12,7 @@ export enum EStorageKey {
   SessionKey = 'SESSDATA',
   Settings = 'settings',
   AisdeWidth = 'aside-up-list-width',
+  Theme = 'theme',
 }
 
 // 扫码登录的状态码 (轮询接口返回的 data.code)

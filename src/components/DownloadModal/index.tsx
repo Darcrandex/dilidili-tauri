@@ -227,7 +227,7 @@ export default function DownloadModal(props: DownloadModalProps) {
                     'cursor-pointer rounded-md border px-2 py-1 transition-all select-none',
                     isSelected(v.value)
                       ? 'border-primary bg-primary/10'
-                      : 'hover:bg-primary/10 border-transparent bg-gray-100',
+                      : 'hover:bg-primary/10 border-transparent bg-gray-100 dark:bg-neutral-800',
                   )}
                   onClick={() => toggle(v.value)}
                 >

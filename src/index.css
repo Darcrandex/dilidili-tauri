@@ -1,5 +1,24 @@
 @import 'tailwindcss';
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-primary: #fb7299;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #fff;
+  color: #171717;
+}
+
+html.dark body {
+  background-color: #141414;
+  color: rgb(255 255 255 / 85%);
 }

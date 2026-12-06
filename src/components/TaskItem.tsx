@@ -160,13 +160,13 @@ export default function TaskItem(props: TaskItemProps) {
 
   return (
     <>
-      <div className='group flex space-x-4 rounded-md bg-slate-50 transition-all hover:opacity-75'>
+      <div className='group flex space-x-4 rounded-md bg-slate-50 transition-all hover:opacity-75 dark:bg-neutral-900'>
         <ImagView src={props.task.params.videoInfo.pic} className='block h-24 w-40 rounded-l-md object-cover' />
 
         <article className='flex flex-1 flex-col justify-between py-2'>
           <div className='truncate'>
             <p className='truncate font-bold'>{props.task.params.videoInfo.title}</p>
-            <p className='mt-0 text-sm text-gray-500'>{bvid}</p>
+            <p className='mt-0 text-sm text-gray-500 dark:text-gray-400'>{bvid}</p>
           </div>
 
           <p className='flex flex-wrap items-center space-x-2 text-sm'>

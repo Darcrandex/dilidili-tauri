@@ -68,24 +68,26 @@ export default function LoginWithCode({ onSuccess }: { onSuccess?: () => void })
 
   return (
     <>
-      <section className='mx-auto h-52 w-52 overflow-hidden rounded-md border border-gray-200 p-2'>
+      <section className='mx-auto h-52 w-52 overflow-hidden rounded-md border border-gray-200 p-2 dark:border-neutral-700'>
         {qrcodeRes?.url ? (
           <div className='relative'>
             <img src={qrcodeRes.base64Url} alt='' className='block h-auto w-full' />
 
             <i
-              className='absolute inset-0 flex cursor-pointer items-center justify-center bg-white/90 opacity-0 transition-all hover:opacity-100'
+              className='absolute inset-0 flex cursor-pointer items-center justify-center bg-white/90 opacity-0 transition-all hover:opacity-100 dark:bg-neutral-900/90'
               onClick={onRefresh}
             >
               刷新二维码
             </i>
           </div>
         ) : (
-          <div className='flex h-full items-center justify-center text-sm text-slate-400'>二维码加载中...</div>
+          <div className='flex h-full items-center justify-center text-sm text-slate-400 dark:text-slate-500'>
+            二维码加载中...
+          </div>
         )}
       </section>
 
-      <p className='mt-3 text-center text-sm text-slate-500'>{statusText}</p>
+      <p className='mt-3 text-center text-sm text-slate-500 dark:text-slate-400'>{statusText}</p>
     </>
   )
 }

@@ -69,7 +69,7 @@ export default function SpaceMain() {
         </Row>
 
         {isPending ? (
-          <p className='my-10 text-center text-slate-500'>加载中...</p>
+          <p className='my-10 text-center text-slate-500 dark:text-slate-400'>加载中...</p>
         ) : (
           data?.records?.length === 0 && <Nothing>啥也没有...</Nothing>
         )}

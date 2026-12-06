@@ -91,7 +91,7 @@ export default function SearchPage() {
 
                 <div className='ml-2'>
                   <p className='cursor-pointer text-sm transition-colors hover:opacity-80'>{videoInfo.owner.name}</p>
-                  <p className='text-sm text-gray-500'>MID: {videoInfo.owner.mid}</p>
+                  <p className='text-sm text-gray-500 dark:text-gray-400'>MID: {videoInfo.owner.mid}</p>
                 </div>
               </article>
 

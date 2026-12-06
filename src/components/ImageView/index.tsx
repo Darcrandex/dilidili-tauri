@@ -53,7 +53,10 @@ export default function ImageView(props: UImageProps) {
   return (
     <>
       <div
-        className={cls('min-h-8 overflow-hidden bg-slate-100 bg-center bg-no-repeat transition-all', props.className)}
+        className={cls(
+          'min-h-8 overflow-hidden bg-slate-100 bg-center bg-no-repeat transition-all dark:bg-neutral-800',
+          props.className,
+        )}
         style={props.style}
         onClick={props.onClick}
       >

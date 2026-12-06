@@ -48,7 +48,7 @@ export default function NavTabs(props: IProps) {
               'mx-4 cursor-pointer py-4 font-bold transition-all',
               !!props.activeKey && v.key.includes(props.activeKey)
                 ? 'text-primary'
-                : 'hover:text-primary/80 text-slate-700',
+                : 'hover:text-primary/80 text-slate-700 dark:text-slate-300',
             )}
           >
             {v.title}

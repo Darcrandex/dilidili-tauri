@@ -60,7 +60,7 @@ export default function AboutPage() {
         <Descriptions title='dilidili' items={items} />
 
         <Divider />
-        <p className='text-center text-slate-400'>buy me a coffee</p>
+        <p className='text-center text-slate-400 dark:text-slate-500'>buy me a coffee</p>
         <img src='/images/pay-by-wechat.png' alt='pay' className='mx-auto block h-auto w-48' />
       </div>
     </>

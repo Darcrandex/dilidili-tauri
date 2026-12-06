@@ -23,7 +23,7 @@ export default function HomeLayout() {
   return (
     <>
       <section className='flex h-screen flex-col'>
-        <header className='relative flex items-center border-b border-gray-200 select-none'>
+        <header className='relative flex items-center border-b border-gray-200 bg-white select-none dark:border-neutral-800 dark:bg-[#141414]'>
           <img src={logoImage} alt='dilidili' className='mx-4 h-8 w-auto' />
 
           <nav className='ml-4 flex items-center space-x-2'>
@@ -38,7 +38,7 @@ export default function HomeLayout() {
           </nav>
         </header>
 
-        <div className='flex-1 overflow-auto'>
+        <div className='flex-1 overflow-auto bg-white dark:bg-[#141414]'>
           <Suspense fallback={null}>
             <Outlet />
           </Suspense>

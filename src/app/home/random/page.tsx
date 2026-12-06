@@ -13,7 +13,7 @@ import { Button, Col, Row } from 'antd'
 export default function RandomPage() {
   const { data, isPending, refetch } = useQuery({
     queryKey: ['video', 'random'],
-    queryFn: () => mediaService.randomMedias(48),
+    queryFn: () => mediaService.randomMedias(24),
   })
 
   return (
@@ -34,7 +34,7 @@ export default function RandomPage() {
         </Row>
 
         {isPending ? (
-          <p className='my-10 text-center text-slate-500'>加载中...</p>
+          <p className='my-10 text-center text-slate-500 dark:text-slate-400'>加载中...</p>
         ) : (
           data?.length === 0 && <Nothing>啥也没有...</Nothing>
         )}

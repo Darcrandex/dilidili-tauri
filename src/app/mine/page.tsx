@@ -33,12 +33,12 @@ export default function MinePage() {
 
   return (
     <>
-      {isLoading && <p className='my-10 text-center text-slate-400'>loading...</p>}
+      {isLoading && <p className='my-10 text-center text-slate-400 dark:text-slate-500'>loading...</p>}
 
       {isLogin ? (
         <>
           <div className='mx-auto max-w-7xl p-4'>
-            <section className='flex items-center rounded-lg bg-slate-50 p-4'>
+            <section className='flex items-center rounded-lg bg-slate-50 p-4 dark:bg-neutral-900'>
               <ImageView src={profile?.face} className='h-20 w-20 rounded-full' />
 
               <div className='ml-4'>
@@ -49,7 +49,7 @@ export default function MinePage() {
                   </sup>
                   <sup className='bg-primary rounded-full px-2 py-1 text-xs text-white'>{profile.vip_label.text}</sup>
                 </p>
-                <p className='mt-2 text-sm text-gray-500'>MID:{profile?.mid}</p>
+                <p className='mt-2 text-sm text-gray-500 dark:text-gray-400'>MID:{profile?.mid}</p>
               </div>
 
               <Button className='ml-auto' icon={<LogoutOutlined />} onClick={onLogout}>
